@@ -241,21 +241,6 @@ Analyse:
 
 ---
 
-# 3. Daily study routine
-
-| Time | Activity |
-|---|---|
-| 6:30–7:00 AM | Yoga and morning routine |
-| 7:00–8:30 AM | Aptitude |
-| 9:00 AM–12:50 PM | Product Analyst technical preparation |
-| 2:00–6:00 PM | PlacementPilot / office work |
-| 7:30–9:00 PM | Secondary learning and revision |
-| 9:30–10:30 PM | Research paper / academic work |
-
-**Sunday:** Personal time, rest and self-care. No compulsory study schedule.
-
----
-
 # 4. Learning priorities
 
 ### Highest priority
