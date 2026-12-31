@@ -332,4 +332,3 @@ I will prioritise understanding and practical application.
 
 I am building my professional life, keeping promises to myself and creating a life I genuinely enjoy.
 
-**I am open to others, but I am mine.** ❤️
